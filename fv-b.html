@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FV案B｜パティスリー ユキノハコ</title>
+  <meta name="description" content="12月だけの3つのケーキを、受け取りの日に合わせてひとつずつ仕上げます。ご予約：12月18日まで／お受け取り：12月23日〜25日">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #f6eadc;
+      --color-bg-soft: #f3d5dc;
+      --color-main: #e7b3bf;
+      --color-button: #2ec4a0;
+      --color-button-text: #14352c;
+      --color-text: #3d2c2a;
+      --color-text-muted: #5c4844;
+      --color-line: #e0cbb8;
+      --color-panel: #fff8f1;
+      --font-ja: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif;
+      --font-en: "Cormorant Garamond", "Times New Roman", serif;
+      --space-page: 40px;
+      --header-height: 80px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-ja);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--color-bg);
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      width: min(1200px, calc(100% - var(--space-page) * 2));
+      min-height: var(--header-height);
+      margin-inline: auto;
+    }
+
+    .header__logo {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .header__logo-en {
+      display: block;
+      margin-top: 2px;
+      color: var(--color-text-muted);
+      font-family: var(--font-en);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 28px;
+      border-radius: 999px;
+      background: var(--color-button);
+      color: var(--color-button-text);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .fv {
+      position: relative;
+      aspect-ratio: 1536 / 1024;
+      overflow: hidden;
+    }
+
+    .fv__photo {
+      position: absolute;
+      inset: 0;
+    }
+
+    .fv__photo img {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .fv__en {
+      position: absolute;
+      top: 24px;
+      left: 50%;
+      z-index: 2;
+      margin: 0;
+      color: var(--color-text);
+      font-family: var(--font-en);
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      white-space: nowrap;
+      text-shadow: 0 0 12px rgba(255, 248, 241, 0.92);
+      transform: translateX(-50%);
+    }
+
+    .fv__inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      height: 100%;
+      padding: 88px var(--space-page) 64px;
+    }
+
+    .fv__panel {
+      width: min(460px, 46%);
+      text-align: left;
+    }
+
+    .fv__title {
+      margin: 0 0 18px;
+      font-size: clamp(28px, 2.8vw, 40px);
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: 0.03em;
+      text-shadow: 0 0 12px rgba(255, 248, 241, 0.92);
+    }
+
+    .fv__title-line {
+      display: block;
+      white-space: nowrap;
+    }
+
+    .fv__text {
+      margin: 0 0 20px;
+      color: var(--color-text);
+      text-shadow: 0 0 10px rgba(255, 248, 241, 0.92);
+    }
+
+    .fv__cta {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 32px;
+    }
+
+    .fv__label {
+      margin: 0;
+      color: var(--color-text);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-align: center;
+      text-shadow: 0 0 10px rgba(255, 248, 241, 0.92);
+    }
+
+    .fv__label-mark {
+      margin: 0 8px;
+      color: var(--color-text);
+      font-weight: 500;
+    }
+
+    .fv .button {
+      margin-top: 8px;
+    }
+
+    .fv__period {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 16px;
+    }
+
+    .fv__period p {
+      display: grid;
+      gap: 4px;
+      margin: 0;
+      padding: 12px 20px 14px;
+      border-radius: 20px;
+      background: rgba(255, 248, 241, 0.94);
+      font-weight: 700;
+    }
+
+    .fv__period-label {
+      color: var(--color-text-muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .fv__period-value {
+      font-size: 22px;
+      line-height: 1.3;
+      letter-spacing: 0.02em;
+    }
+
+    @media (max-width: 767px) {
+      :root {
+        --space-page: 20px;
+        --header-height: 68px;
+      }
+
+      body {
+        font-size: 15px;
+      }
+
+      .header__logo {
+        font-size: 14px;
+      }
+
+      .header__logo-en {
+        font-size: 11px;
+      }
+
+      .button {
+        min-height: 44px;
+        padding: 0 16px;
+        font-size: 14px;
+      }
+
+      .fv {
+        aspect-ratio: auto;
+        overflow: visible;
+      }
+
+      .fv__photo {
+        position: relative;
+        aspect-ratio: 1536 / 1024;
+      }
+
+      .fv__photo img {
+        object-position: center top;
+      }
+
+      .fv__en {
+        top: 16px;
+        font-size: 22px;
+      }
+
+      .fv__inner {
+        height: auto;
+        padding: 28px 20px 40px;
+        background: var(--color-bg);
+      }
+
+      .fv__title,
+      .fv__text,
+      .fv__label {
+        text-shadow: none;
+      }
+
+      .fv__period p {
+        background: #fff8f1;
+      }
+
+      .fv__period-value {
+        font-size: 20px;
+      }
+
+      .fv__panel {
+        width: 100%;
+        text-align: left;
+      }
+
+      .fv__title {
+        font-size: 26px;
+      }
+
+      .fv__cta {
+        margin-top: 28px;
+      }
+
+      .fv__label {
+        font-size: 12px;
+      }
+
+      .fv .button {
+        width: auto;
+        margin-top: 8px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .fv__title-line {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <p class="header__logo">
+        パティスリー ユキノハコ
+        <span class="header__logo-en" lang="en">Patisserie Yukinohako</span>
+      </p>
+      <a class="button" href="#reserve">予約する</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="fv">
+      <div class="fv__photo">
+        <img src="./image/main-light.jpg" alt="白いクリームと苺をのせたショートケーキ" width="1536" height="1024" fetchpriority="high">
+      </div>
+      <p class="fv__en" lang="en">Christmas Cake</p>
+      <div class="fv__inner">
+        <div class="fv__panel">
+          <h1 class="fv__title">
+            <span class="fv__title-line">箱を開ける瞬間が、</span>
+            <span class="fv__title-line">いちばんの贈りもの。</span>
+          </h1>
+          <p class="fv__text">12月だけの3つのケーキを、<br>受け取りの日に合わせてひとつずつ仕上げます。</p>
+          <div class="fv__period">
+            <p>
+              <span class="fv__period-label">ご予約</span>
+              <span class="fv__period-value">12月18日まで</span>
+            </p>
+            <p>
+              <span class="fv__period-label">お受け取り</span>
+              <span class="fv__period-value">12月23日〜25日</span>
+            </p>
+          </div>
+          <div class="fv__cta">
+            <p class="fv__label"><span class="fv__label-mark" aria-hidden="true">\</span>クリスマスケーキ ご予約受付中<span class="fv__label-mark" aria-hidden="true">/</span></p>
+            <a class="button" href="#reserve">ケーキを予約する</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

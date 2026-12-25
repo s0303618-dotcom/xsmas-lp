@@ -7,6 +7,9 @@
   --color-button-text: #ffffff;
   --color-text: #3d2c2a;
   --color-text-muted: #5c4844;
+  --color-footer: #3d2c2a;
+  --color-footer-text: #ffffff;
+  --color-footer-muted: rgba(255, 255, 255, 0.78);
   --color-line: #e0cbb8;
   --color-panel: #fff8f1;
   --font-ja: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif;
@@ -93,6 +96,8 @@ a {
 
 .fv {
   position: relative;
+  width: 100vw;
+  max-width: 100%;
   aspect-ratio: 1536 / 1024;
   overflow: hidden;
 }
@@ -100,14 +105,19 @@ a {
 .fv__photo {
   position: absolute;
   inset: 0;
+  width: 100%;
+  overflow: hidden;
 }
 
 .fv__photo img {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 150%;
+  height: 150%;
   max-width: none;
   object-fit: cover;
-  object-position: center top;
+  object-position: left top;
 }
 
 .fv__en {
@@ -131,14 +141,14 @@ a {
   z-index: 1;
   display: flex;
   align-items: center;
-  width: min(1200px, calc(100% - var(--space-page) * 2));
+  width: 100%;
   height: 100%;
-  margin-inline: auto;
-  padding: 88px 0 64px;
+  padding: 88px 40px 64px 0;
 }
 
 .fv__panel {
-  width: min(520px, 48%);
+  width: 520px;
+  margin-left: 180px;
   text-align: left;
 }
 
@@ -193,7 +203,7 @@ a {
 .fv__period {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: clamp(6px, 0.8vw, 10px);
   margin: 0 0 16px;
 }
 
@@ -201,22 +211,23 @@ a {
   display: grid;
   gap: 4px;
   margin: 0;
-  padding: 12px 20px 14px;
-  border-radius: 20px;
+  padding: clamp(8px, 1vw, 12px) clamp(12px, 1.6vw, 20px) clamp(10px, 1.1vw, 14px);
+  border-radius: clamp(14px, 1.6vw, 20px);
   background: rgba(255, 248, 241, 0.94);
   font-weight: 700;
 }
 
 .fv__period-label {
   color: var(--color-text-muted);
-  font-size: 13px;
+  font-size: clamp(11px, 1vw, 13px);
   font-weight: 700;
 }
 
 .fv__period-value {
-  font-size: 22px;
+  font-size: clamp(16px, 1.7vw, 22px);
   line-height: 1.3;
   letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .section {
@@ -622,8 +633,8 @@ a {
 
 .footer {
   padding-block: 20px 18px;
-  border-top: 1px solid var(--color-line);
-  background: var(--color-bg);
+  background: var(--color-footer);
+  color: var(--color-footer-text);
   line-height: 1.5;
 }
 
@@ -645,7 +656,7 @@ a {
 .footer__logo-en {
   display: block;
   margin-top: 2px;
-  color: var(--color-text-muted);
+  color: var(--color-footer-muted);
   font-family: var(--font-en);
   font-size: 12px;
   font-weight: 500;
@@ -664,17 +675,28 @@ a {
 .footer__note {
   grid-column: 1 / -1;
   margin: 20px 0 0;
-  color: var(--color-text-muted);
+  color: var(--color-footer-muted);
   font-size: 12px;
   text-align: center;
 }
 
+@media (max-width: 1679px) {
+  .fv__panel {
+    margin-left: 96px;
+  }
+}
+
+@media (max-width: 1279px) {
+  .fv__panel {
+    width: min(480px, 42%);
+    margin-left: 72px;
+  }
+}
+
 @media (max-width: 1023px) {
   .fv__en {
-    left: var(--space-page);
     font-size: 22px;
     letter-spacing: 0.14em;
-    transform: none;
   }
 
   .fv__inner {
@@ -682,7 +704,8 @@ a {
   }
 
   .fv__panel {
-    width: min(560px, 68%);
+    width: min(400px, 44%);
+    margin-left: 56px;
   }
 
   .fv__title {
@@ -742,16 +765,21 @@ a {
   }
 
   .fv {
+    width: 100%;
     aspect-ratio: auto;
     overflow: visible;
   }
 
   .fv__photo {
     position: relative;
+    overflow: hidden;
+    width: 100%;
     aspect-ratio: 1536 / 1024;
   }
 
   .fv__photo img {
+    width: 100%;
+    height: 100%;
     object-position: center top;
   }
 
@@ -777,15 +805,22 @@ a {
   }
 
   .fv__period p {
+    padding: 10px 16px 12px;
+    border-radius: 16px;
     background: #fff8f1;
   }
 
+  .fv__period-label {
+    font-size: 12px;
+  }
+
   .fv__period-value {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .fv__panel {
     width: 100%;
+    margin-left: 0;
     text-align: center;
   }
 
@@ -881,6 +916,31 @@ a {
     font-size: 18px;
   }
 
+  .cakes__price {
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 0;
+    align-items: stretch;
+  }
+
+  .cakes__price-row {
+    padding-inline: 14px;
+  }
+
+  .cakes__price-row:first-child {
+    padding-left: 0;
+  }
+
+  .cakes__price-row:last-child {
+    padding-right: 0;
+  }
+
+  .cakes__price-row + .cakes__price-row {
+    padding-top: 0;
+    border-top: 0;
+    border-left: 1px solid var(--color-line);
+  }
+
   .flow__list {
     gap: 24px;
     padding: 10px 0 0 8px;
@@ -914,12 +974,10 @@ a {
 
   .cakes__switch {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
 
-  .cakes__item,
-  .cakes__item[hidden],
-  .js .cakes__item[hidden] {
-    display: grid;
+  .cakes__item {
     grid-template-columns: 1fr;
     height: auto;
   }
@@ -928,9 +986,14 @@ a {
     margin-top: 20px;
   }
 
-  .cakes__thumbs,
+  .js .cakes__item + .cakes__item {
+    margin-top: 0;
+  }
+
   .js .cakes__thumbs {
-    display: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .footer {
