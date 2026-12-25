@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クリスマスケーキのご予約｜パティスリー ユキノハコ</title>
+  <meta name="description" content="12月だけの3つのケーキを、受け取りの日に合わせてひとつずつ仕上げます。ご予約：12月18日まで／お受け取り：12月23日〜25日">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <p class="header__logo">
+        パティスリー ユキノハコ
+        <span class="header__logo-en" lang="en">Patisserie Yukinohako</span>
+      </p>
+      <a class="button" href="#reserve">予約する</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="fv">
+      <div class="fv__photo">
+        <img src="./image/main-light.jpg" alt="白いクリームと苺をのせたショートケーキ" width="1536" height="1024" fetchpriority="high">
+      </div>
+      <p class="fv__en" lang="en">Christmas Cake</p>
+      <div class="fv__inner">
+        <div class="fv__panel">
+          <h1 class="fv__title">
+            <span class="fv__title-line">箱を開ける瞬間が、</span>
+            <span class="fv__title-line">いちばんの贈りもの。</span>
+          </h1>
+          <p class="fv__text">12月だけの3つのケーキを、<br>受け取りの日に合わせてひとつずつ仕上げます。</p>
+          <div class="fv__period">
+            <p>
+              <span class="fv__period-label">ご予約</span>
+              <span class="fv__period-value">12月18日まで</span>
+            </p>
+            <p>
+              <span class="fv__period-label">お受け取り</span>
+              <span class="fv__period-value">12月23日〜25日</span>
+            </p>
+          </div>
+          <div class="fv__cta">
+            <p class="fv__label"><span class="fv__label-mark" aria-hidden="true">\</span>クリスマスケーキ ご予約受付中<span class="fv__label-mark" aria-hidden="true">/</span></p>
+            <a class="button" href="#reserve">ケーキを予約する</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cakes section">
+      <svg class="cakes__tree" viewBox="0 0 160 220" width="160" height="220" aria-hidden="true" focusable="false">
+        <path fill-rule="evenodd" d="M80 8L112 62H98L128 112H110L146 172H90V210H70V172H14L50 112H32L62 62H48ZM80 62L88 78L80 94L72 78ZM58 122L66 138L58 154L50 138ZM102 122L110 138L102 154L94 138Z"/>
+      </svg>
+      <div class="section__inner">
+        <p class="section__en" lang="en">Christmas Cake</p>
+        <h2 class="section__title section__title--deco">
+          <svg class="deco deco--ribbon" viewBox="0 0 220 160" width="220" height="160" aria-hidden="true" focusable="false">
+            <path d="M96 58C76 30 44 16 24 26C8 36 14 74 30 84C50 94 80 84 96 70"/>
+            <path d="M124 58C144 30 176 16 196 26C212 36 206 74 190 84C170 94 140 84 124 70"/>
+            <path d="M98 52C106 48 116 48 122 52C128 58 128 70 122 76C114 80 104 80 98 76C92 70 92 58 98 52Z"/>
+            <path d="M100 78C92 102 76 126 54 144L52 124L34 122C56 110 78 94 94 72"/>
+            <path d="M120 78C128 102 144 126 166 144L168 124L186 122C164 110 142 94 126 72"/>
+            <path d="M94 62C74 52 54 48 38 50"/>
+            <path d="M126 62C146 52 166 48 182 50"/>
+          </svg>
+          <span>今年のクリスマスケーキ</span>
+          <svg class="deco deco--ribbon deco--flip" viewBox="0 0 220 160" width="220" height="160" aria-hidden="true" focusable="false">
+            <path d="M96 58C76 30 44 16 24 26C8 36 14 74 30 84C50 94 80 84 96 70"/>
+            <path d="M124 58C144 30 176 16 196 26C212 36 206 74 190 84C170 94 140 84 124 70"/>
+            <path d="M98 52C106 48 116 48 122 52C128 58 128 70 122 76C114 80 104 80 98 76C92 70 92 58 98 52Z"/>
+            <path d="M100 78C92 102 76 126 54 144L52 124L34 122C56 110 78 94 94 72"/>
+            <path d="M120 78C128 102 144 126 166 144L168 124L186 122C164 110 142 94 126 72"/>
+            <path d="M94 62C74 52 54 48 38 50"/>
+            <path d="M126 62C146 52 166 48 182 50"/>
+          </svg>
+        </h2>
+        <p class="section__lead">定番から大人の味まで、3種類をご用意しました。</p>
+        <div class="cakes__switch">
+          <div class="cakes__panels">
+            <article class="cakes__item is-active" id="cake-panel-1" role="tabpanel" aria-labelledby="cake-tab-1">
+              <img src="./image/shortcake.jpg" alt="苺をのせたショートケーキと切り分けた一切れ" width="1448" height="1086" loading="lazy">
+              <div class="cakes__body">
+                <h3 class="cakes__name">苺のショートケーキ</h3>
+                <p class="cakes__desc">きめ細かなスポンジに、苺と軽い口どけの生クリームを重ねました。</p>
+                <p class="cakes__price">
+                  <span class="cakes__price-row">
+                    <span>4号（2〜3名）</span>
+                    <span>4,200円</span>
+                  </span>
+                  <span class="cakes__price-row">
+                    <span>5号（4〜6名）</span>
+                    <span>5,400円</span>
+                  </span>
+                </p>
+              </div>
+            </article>
+            <article class="cakes__item" id="cake-panel-2" role="tabpanel" aria-labelledby="cake-tab-2" hidden>
+              <img src="./image/buche-de-noel.jpg" alt="チョコレートクリームで包んだブッシュ・ド・ノエル" width="1448" height="1086" loading="lazy">
+              <div class="cakes__body">
+                <h3 class="cakes__name">ブッシュ・ド・ノエル</h3>
+                <p class="cakes__desc">薪の形のロールケーキ。ほろ苦いチョコレートクリームで包みました。</p>
+                <p class="cakes__price">
+                  <span class="cakes__price-row">
+                    <span>長さ15cm（3〜4名）</span>
+                    <span>4,600円</span>
+                  </span>
+                </p>
+              </div>
+            </article>
+            <article class="cakes__item" id="cake-panel-3" role="tabpanel" aria-labelledby="cake-tab-3" hidden>
+              <img src="./image/pistachio-berry-mousse.jpg" alt="ラズベリーをのせたピスタチオのムース" width="1448" height="1086" loading="lazy">
+              <div class="cakes__body">
+                <h3 class="cakes__name">ピスタチオとベリーのムース</h3>
+                <p class="cakes__desc">香ばしいピスタチオに、甘酸っぱいベリーを合わせた大人の味です。</p>
+                <p class="cakes__price">
+                  <span class="cakes__price-row">
+                    <span>4号（2〜3名）</span>
+                    <span>4,800円</span>
+                  </span>
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="cakes__thumbs" role="tablist" aria-label="ケーキを選ぶ">
+            <button class="cakes__thumb" type="button" role="tab" id="cake-tab-1" aria-selected="true" aria-controls="cake-panel-1">
+              <img src="./image/shortcake.jpg" alt="" width="1448" height="1086">
+              <span class="cakes__thumb-name">苺のショートケーキ</span>
+            </button>
+            <button class="cakes__thumb" type="button" role="tab" id="cake-tab-2" aria-selected="false" aria-controls="cake-panel-2">
+              <img src="./image/buche-de-noel.jpg" alt="" width="1448" height="1086">
+              <span class="cakes__thumb-name">ブッシュ・ド・ノエル</span>
+            </button>
+            <button class="cakes__thumb" type="button" role="tab" id="cake-tab-3" aria-selected="false" aria-controls="cake-panel-3">
+              <img src="./image/pistachio-berry-mousse.jpg" alt="" width="1448" height="1086">
+              <span class="cakes__thumb-name">ピスタチオとベリーのムース</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="flow section">
+      <svg class="flow__wave flow__wave--top" viewBox="0 0 1200 200" width="1200" height="200" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+        <path opacity=".45" d="M0 200V110C140 50 270 40 420 92C560 140 700 50 860 46C1000 42 1110 80 1200 116V200Z"/>
+        <path d="M0 200V150C160 110 300 118 460 150C640 186 780 112 940 112C1050 112 1130 134 1200 154V200Z"/>
+      </svg>
+      <svg class="flow__house" viewBox="0 0 320 180" width="320" height="180" aria-hidden="true" focusable="false">
+        <path fill-rule="evenodd" d="M10 172V92L56 46L102 92V172H68V130H44V172ZM44 88H68V110H44ZM112 172V60H128V34H142V60H196V172ZM126 76H148V98H126ZM160 76H182V98H160ZM126 114H148V136H126ZM160 114H182V136H160ZM206 172V98L258 54L310 98V172H276V128H240V172ZM258 82A10 10 0 1 0 258.1 82Z"/>
+      </svg>
+      <div class="section__inner">
+        <div class="flow__layout">
+          <div class="flow__intro">
+            <p class="section__en" lang="en">How to Reserve</p>
+            <h2 class="section__title">ご予約からお受け取りまで</h2>
+          </div>
+          <ol class="flow__list">
+            <li class="flow__item">
+              <div class="flow__head">
+                <span class="flow__num" lang="en">01</span>
+                <svg class="flow__icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+                  <path d="M10 28c0-6 6-10 14-10s14 4 14 10v8H10v-8Z"/>
+                  <path d="M10 36h28"/>
+                  <path d="M18 18c0-4 2-7 6-8 4 1 6 4 6 8"/>
+                  <path d="M24 10v4"/>
+                </svg>
+              </div>
+              <div class="flow__body">
+                <h3 class="flow__name">ケーキを選ぶ</h3>
+                <p class="flow__desc">ケーキの種類とサイズをお選びください。</p>
+              </div>
+            </li>
+            <li class="flow__item">
+              <div class="flow__head">
+                <span class="flow__num" lang="en">02</span>
+                <svg class="flow__icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+                  <rect x="9" y="12" width="30" height="26" rx="4"/>
+                  <path d="M9 20h30"/>
+                  <path d="M17 8v8"/>
+                  <path d="M31 8v8"/>
+                  <path d="M17 28h4"/>
+                  <path d="M27 28h4"/>
+                  <path d="M17 34h4"/>
+                </svg>
+              </div>
+              <div class="flow__body">
+                <h3 class="flow__name">受け取り日を決める</h3>
+                <p class="flow__desc">12月23日〜25日の中から、日付と時間帯をお選びください。</p>
+              </div>
+            </li>
+            <li class="flow__item">
+              <div class="flow__head">
+                <span class="flow__num" lang="en">03</span>
+                <svg class="flow__icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+                  <path d="M8 20 24 10l16 10"/>
+                  <path d="M12 20v16h24V20"/>
+                  <path d="M20 36V26h8v10"/>
+                </svg>
+              </div>
+              <div class="flow__body">
+                <h3 class="flow__name">お店で受け取る</h3>
+                <p class="flow__desc">予約番号をお伝えください。お支払いは店頭でお願いします。</p>
+              </div>
+            </li>
+          </ol>
+          <div class="flow__notes">
+            <p>※数量限定のため、締切前に受付を終了する場合があります。</p>
+            <p>※アレルギーのある方は、ご予約の前にお問い合わせください。</p>
+          </div>
+        </div>
+      </div>
+      <svg class="flow__wave flow__wave--bottom" viewBox="0 0 1200 200" width="1200" height="200" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+        <path opacity=".45" d="M0 200V110C140 50 270 40 420 92C560 140 700 50 860 46C1000 42 1110 80 1200 116V200Z"/>
+        <path d="M0 200V150C160 110 300 118 460 150C640 186 780 112 940 112C1050 112 1130 134 1200 154V200Z"/>
+      </svg>
+    </section>
+
+    <section class="reserve section" id="reserve">
+      <svg class="reserve__stars reserve__stars--left" viewBox="0 0 220 160" width="220" height="160" aria-hidden="true" focusable="false">
+        <path fill-rule="evenodd" d="M78.0 18.0L87.2 61.8L124.7 37.3L100.2 74.8L144.0 84.0L100.2 93.2L124.7 130.7L87.2 106.2L78.0 150.0L68.8 106.2L31.3 130.7L55.8 93.2L12.0 84.0L55.8 74.8L31.3 37.3L68.8 61.8ZM78.0 64.0L84.4 77.6L98.0 84.0L84.4 90.4L78.0 104.0L71.6 90.4L58.0 84.0L71.6 77.6ZM166.0 14.0L172.4 37.6L196.0 44.0L172.4 50.4L166.0 74.0L159.6 50.4L136.0 44.0L159.6 37.6ZM178.0 96.0L183.7 112.3L200.0 118.0L183.7 123.7L178.0 140.0L172.3 123.7L156.0 118.0L172.3 112.3Z"/>
+      </svg>
+      <svg class="reserve__stars" viewBox="0 0 220 160" width="220" height="160" aria-hidden="true" focusable="false">
+        <path fill-rule="evenodd" d="M78.0 18.0L87.2 61.8L124.7 37.3L100.2 74.8L144.0 84.0L100.2 93.2L124.7 130.7L87.2 106.2L78.0 150.0L68.8 106.2L31.3 130.7L55.8 93.2L12.0 84.0L55.8 74.8L31.3 37.3L68.8 61.8ZM78.0 64.0L84.4 77.6L98.0 84.0L84.4 90.4L78.0 104.0L71.6 90.4L58.0 84.0L71.6 77.6ZM166.0 14.0L172.4 37.6L196.0 44.0L172.4 50.4L166.0 74.0L159.6 50.4L136.0 44.0L159.6 37.6ZM178.0 96.0L183.7 112.3L200.0 118.0L183.7 123.7L178.0 140.0L172.3 123.7L156.0 118.0L172.3 112.3Z"/>
+      </svg>
+      <div class="section__inner">
+        <p class="section__en" lang="en">Reservation</p>
+        <p class="deco-wrap" aria-hidden="true">
+          <svg class="deco deco--ribbon" viewBox="0 0 220 160" width="220" height="160" aria-hidden="true" focusable="false">
+            <path d="M96 58C76 30 44 16 24 26C8 36 14 74 30 84C50 94 80 84 96 70"/>
+            <path d="M124 58C144 30 176 16 196 26C212 36 206 74 190 84C170 94 140 84 124 70"/>
+            <path d="M98 52C106 48 116 48 122 52C128 58 128 70 122 76C114 80 104 80 98 76C92 70 92 58 98 52Z"/>
+            <path d="M100 78C92 102 76 126 54 144L52 124L34 122C56 110 78 94 94 72"/>
+            <path d="M120 78C128 102 144 126 166 144L168 124L186 122C164 110 142 94 126 72"/>
+            <path d="M94 62C74 52 54 48 38 50"/>
+            <path d="M126 62C146 52 166 48 182 50"/>
+          </svg>
+        </p>
+        <h2 class="section__title">ご予約は12月18日まで</h2>
+        <p class="section__lead">今年のクリスマスを、とっておきのケーキと。</p>
+        <a class="button" href="#">ケーキを予約する</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__logo">
+        パティスリー ユキノハコ
+        <span class="footer__logo-en" lang="en">Patisserie Yukinohako</span>
+      </p>
+      <div class="footer__meta">
+        <p class="footer__info">営業時間 10:00〜19:00 ／ 定休日 水曜日</p>
+        <p class="footer__info">12月23日〜25日は休まず営業します。</p>
+      </div>
+      <p class="footer__note">※このサイトは、架空の洋菓子店を題材にした制作物です。写真はAIで生成しています。</p>
+    </div>
+  </footer>
+  <script src="./js/cakes.js"></script>
+</body>
+</html>
